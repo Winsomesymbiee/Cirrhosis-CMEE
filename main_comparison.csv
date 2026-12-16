@@ -1,0 +1,10 @@
+model,Brier,AUC,Unmasked Brier,Unmasked AUC
+Optimized Weighted Ensemble,0.0984,0.8888,0.0957,0.896
+Availability-Aware Adaptive Ensemble,0.0987,0.887,0.0957,0.8935
+Clinical Multi-Expert Ensemble,0.0994,0.8892,0.0974,0.8949
+LR,0.0994,0.8799,0.0948,0.8891
+RF,0.1003,0.8883,0.0992,0.892
+Clinical LR,0.1066,0.8798,0.1066,0.8798
+Extra trees,0.112,0.8626,0.1109,0.8677
+Decision tree,0.1426,0.8049,0.1441,0.8033
+Gaussian NB,0.1529,0.8552,0.1525,0.8652

@@ -1,0 +1,9 @@
+model,difference,lower,upper
+LR,-0.0,-0.0052,0.0052
+Decision tree,-0.0432,-0.0625,-0.0263
+Gaussian NB,-0.0535,-0.0767,-0.0319
+RF,-0.0009,-0.0061,0.0039
+Extra trees,-0.0126,-0.0188,-0.0064
+Clinical LR,-0.0072,-0.0131,-0.002
+Optimized Weighted Ensemble,0.001,-0.0011,0.0031
+Availability-Aware Adaptive Ensemble,0.0007,-0.0015,0.003

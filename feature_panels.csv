@@ -1,0 +1,18 @@
+index,Feature,Panel,Observed patients
+0,Drug,Auxiliary,312
+1,Age,Core clinical,418
+2,Sex,Auxiliary,418
+3,Ascites,Auxiliary,312
+4,Hepatomegaly,Auxiliary,312
+5,Spiders,Auxiliary,312
+6,Edema,Core clinical,418
+7,Bilirubin,Core clinical,418
+8,Cholesterol,Auxiliary,284
+9,Albumin,Core clinical,418
+10,Copper,Auxiliary,310
+11,ALP,Auxiliary,312
+12,AST,Auxiliary,312
+13,Triglycerides,Auxiliary,282
+14,Platelets,Auxiliary,407
+15,Prothrombin,Core clinical,416
+16,Stage,Auxiliary,412
